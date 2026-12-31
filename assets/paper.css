@@ -14,3 +14,6 @@ h1,h2,h3,h4{font-weight:800;letter-spacing:-.03em}
 .total{background:var(--tiger) padding-box!important;display:flex;flex-wrap:wrap;align-items:end;justify-content:space-between;gap:10px 40px}.years{font-size:clamp(54px,8.6vw,136px);font-weight:800;letter-spacing:-.05em;line-height:1.1}.years span{display:block;font-size:clamp(22px,2vw,30px);letter-spacing:-.03em;line-height:1.4}.split{font-weight:600;padding-bottom:.6em}
 .kind{display:inline-block;margin-left:.3em;vertical-align:.18em;padding:0 9px;box-shadow:inset 0 0 0 2px var(--ink);font-size:15px;font-weight:700;line-height:1.75;letter-spacing:0}.kind.full{background:var(--ink);color:#fff}
 @media (max-width:420px){.bar nav{gap:4px}.bar a{padding:0 4px;font-size:15px}.bar .snd{width:42px}}
+
+/* 맡은 일, 결과, 쓰임: 왼쪽 이름표와 오른쪽 큰 글. 작품 크게 보기와 두 작품 페이지가 함께 쓴다 */
+.deed{display:grid;gap:clamp(22px,2.4vw,34px)}.deed div{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,9fr);gap:4px 24px}.deed dt{font-size:18px;font-weight:800;line-height:1.75}.deed dd{max-width:38em;font-size:clamp(18px,1.55vw,22px);line-height:1.7}.deed strong{font-weight:800}@media (max-width:760px){.deed div{grid-template-columns:1fr}}

@@ -20,3 +20,5 @@ html{scroll-behavior:smooth}@media (prefers-reduced-motion:reduce){html{scroll-b
 
 /* 목업: PC에서는 2단으로 길게, 휴대폰에서는 한 줄로 */
 .shots-set ul{display:grid;grid-template-columns:1fr 1fr;gap:0;margin:0;padding:0;list-style:none}.shots-set img{display:block;width:100%;height:auto}@media (max-width:600px){.shots-set ul{grid-template-columns:1fr}}
+
+.deeds{max-width:1320px;margin:0 auto;padding:clamp(60px,8vw,120px) var(--gut) 0}.deeds dt{color:var(--wine)}.deeds+.about-book{padding-top:clamp(50px,6vw,90px)}

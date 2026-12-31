@@ -34,3 +34,5 @@ body{background:#050b1c}.cell{--c:#08132e;color:#fff}.cell:nth-child(even){--c:#
 
 /* 블랙 바탕과 흰 글씨 */
 body{background:#000}body::before{filter:grayscale(1) brightness(.42)}.cell{--c:#0b0b0c}.cell:nth-child(even){--c:#161617}.fill{background:#1f1f21 padding-box}.cell p,.cell li{color:#fff}.cell .first-film{color:#e4e4e6}.rule li{border-top-color:#ffffff45}.legal{background:#000000d9;color:#f0f0f0}.play-box{color:#0b0b0c}.who img,.who li:last-child img,.steps img,.shots img{box-shadow:0 0 0 2px #cfd6dc}
+
+.deed dt{color:#bcd8ea}.deed dd{color:#fff}
