@@ -33,7 +33,7 @@ dialog{position:fixed;inset:0;width:100vw;height:100vh;height:100dvh;max-width:n
 @media (max-width:760px){.work{grid-column:1/-1}.past li{grid-template-columns:1fr auto}.past time{grid-area:1/1}.past em{grid-area:1/2}.past strong{grid-area:2/1}.past .kind{grid-area:2/2;justify-self:end}.past span{grid-area:3/1/4/3}}
 @media (max-width:600px){.shots{gap:22px}.shots li{flex:1 1 100%;max-width:none}.shots li[style*="--r:0"]{flex:0 1 calc(50% - 11px)}}
 .career{scroll-margin-top:76px}
-#own:has(.shots:empty){display:none}.set{margin-top:clamp(30px,3.6vw,56px)}.set h4{padding-top:14px;border-top:2px solid var(--ink)}
+#own:has(.shots:empty){display:none}.set{margin-top:clamp(44px,5vw,76px)}
 /* 기획전, 배너, 상세페이지 모두 같은 크기: 휴대폰 배너 비율(5:4)로 윗부분을 보여준다 */
 .tiles{display:grid;grid-template-columns:repeat(4,1fr);gap:28px 18px;margin-top:18px}.tiles button{display:block;width:100%;padding:0;border:0;background:none;text-align:left}.tiles img{width:100%;aspect-ratio:5/4;object-fit:cover;object-position:50% 0}.tip{margin-top:2px;font-size:16px;color:#55555f}
 .tiles span{display:block;margin-top:9px;font-size:16px;line-height:1.45}
@@ -109,7 +109,7 @@ dialog .v-nav button{background:#8fd3f7 padding-box!important;color:#0f2a3d!impo
 /* 맡은 일, 결과, 쓰임: 제목은 왼쪽, 설명은 오른쪽 */
 /* 크게 보기: 그림보다 먼저 무엇을 어떻게 했는지 읽힌다 */
 /* 이력을 한 화면에 이어서 */
-.uses{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px clamp(20px,2.4vw,40px);margin-top:20px}.uses div{padding-top:14px;border-top:2px solid var(--ink)}.uses dt{font-size:20px;font-weight:800;line-height:1.45;margin-bottom:4px}.use{--c:#ffdfb8!important}
+.uses{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px clamp(20px,2.4vw,40px);margin-top:20px}.uses dt{font-size:20px;font-weight:800;line-height:1.45;margin-bottom:4px}.use{--c:#ffdfb8!important}
 .half+.half+.half{--c:#e4dcf0}.half+.half+.half+.half{--c:#d3e8e1}
 @media (max-width:1100px){.uses{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media (max-width:600px){.uses{grid-template-columns:1fr;gap:16px}}
@@ -118,7 +118,7 @@ dialog .v-nav button{background:#8fd3f7 padding-box!important;color:#0f2a3d!impo
 /* 작품 크게 보기: 큰 제목, 그림, 설명, 전체 그림 차례 */
 .v-bar{position:sticky;top:0;z-index:2;display:flex;align-items:center;gap:16px;margin:0 calc(var(--gut)*-1);padding:14px var(--gut);background:#12131f}.v-tag{font-size:18px;font-weight:800;color:#ffc94a}.v-count{margin-right:auto;font-size:17px;font-variant-numeric:tabular-nums;color:#c9cbd8}
 dialog button{flex:none;min-height:50px;padding:0 18px;border:5px solid;border-image:url(ink.svg) 20 stretch;background:#fff padding-box;color:var(--ink);font-weight:700}.v-film{margin-left:0}
-#big>:not(.v-bar,.v-nav,.v-fly){max-width:1312px;margin-inline:auto}#big-name{margin-top:clamp(18px,4vh,44px);padding-bottom:clamp(18px,2.4vw,30px);border-bottom:2px solid #ffffff66;font-size:clamp(34px,5.2vw,80px);line-height:1.2;text-wrap:balance}
+#big>:not(.v-bar,.v-nav,.v-fly,.cur){max-width:1312px;margin-inline:auto}#big-name{margin-top:clamp(18px,4vh,44px);padding-bottom:clamp(4px,1vw,12px);font-size:clamp(34px,5.2vw,80px);line-height:1.2;text-wrap:balance}
 #big-name b{display:inline-block;font-weight:inherit}#big-name i{display:inline-block;font-style:normal}#big-name.stamp i{animation:press .42s cubic-bezier(.2,1.3,.4,1) calc(var(--d) + var(--i)*.028s) backwards}
 .v-hero{margin-top:clamp(18px,2.4vw,30px)}.v-hero img{width:100%;object-fit:cover;object-position:50% 0}.v-hero.tall img{width:min(100%,760px);margin:0 auto}.v-fly{position:fixed;z-index:4;max-width:none;object-fit:cover;object-position:50% 0;pointer-events:none}body>.v-fly{z-index:60}
 #big .deed{margin-block:clamp(40px,5.5vw,84px)}#big .deed dt{color:#ffc94a}#big .deed dd{color:#eceef6}#big .deed strong{color:#fff}.v-ai{margin-top:28px;font-size:16px;color:#b9bccb}
@@ -147,3 +147,20 @@ dialog button{flex:none;min-height:50px;padding:0 18px;border:5px solid;border-i
 .tiles img{border-radius:12px;box-shadow:none}
 .split b+b{color:var(--ink)}.jobs .sum p{color:#a52a38}.bj-years{font-size:clamp(64px,7.4vw,112px)}
 .school li{background:#e4dcf0;color:var(--ink);border-radius:14px}.school li+li{background:#d3e8e1}.school time{color:#8f3208}.bj-win{border-radius:14px}
+/* 칸 안은 선 없이 간격으로 나눈다. 삼성씨앤에이치는 세 칸씩 두 줄, 학력과 논문은 같은 상자 두 개씩, 수상은 네 칸 */
+.work-line{margin-top:8px;font-size:18px;line-height:1.65;text-wrap:pretty}
+.jobs time{color:#a52a38}
+@media (min-width:1001px){.big-job{grid-template-columns:repeat(3,minmax(0,1fr));gap:0 clamp(24px,3vw,48px)}.bj-did{display:contents}.bj-who{grid-row:1/span 2}.bj-intro,.bj-win{grid-column:2/-1}.bj-win{align-self:start}.bj-did ul{grid-column:1/-1;grid-template-columns:repeat(3,minmax(0,1fr));gap:30px clamp(24px,3vw,48px);margin-top:clamp(36px,3.6vw,54px)}}
+.cv{gap:clamp(40px,4vw,60px) clamp(24px,3vw,48px)}.cv section+section{margin-top:0}.cv .wide{grid-column:1/-1}
+.school,.papers{grid-template-columns:repeat(2,minmax(0,1fr));gap:14px clamp(14px,1.6vw,24px)}.school li,.papers li{padding:20px 24px;border-radius:14px}
+.school time{color:#5b3a94}.school li+li time{color:#17695c}.papers li{background:#fbe8bd}.papers time{font-size:16px;color:#8a4b00}
+.prizes{grid-template-columns:repeat(4,minmax(0,1fr));gap:20px clamp(18px,2.2vw,34px)}.prizes li{display:block}.prizes time,.prizes strong,.prizes span{display:block}.prizes time{font-size:16px;color:#a52a38}
+@media (max-width:1000px){.prizes{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:760px){.school,.papers{grid-template-columns:minmax(0,1fr)}}
+@media (max-width:600px){.prizes strong{font-size:17px}}
+/* 총 경력: 6년만 크게, 나머지는 작게 */
+.total .years{font-size:clamp(116px,12vw,178px);line-height:1}.total .years span{font-size:clamp(19px,1.6vw,24px);margin-bottom:.2em}.total .years small{font-size:.22em;margin-left:.3em}
+.total .split{margin-top:14px;font-size:clamp(18px,1.55vw,22px)}.split b+b{color:#ffe9d9;font-weight:600}
+@media (min-width:821px){.me-pic{aspect-ratio:auto;align-self:stretch;min-height:min(29.5vw,430px)}}
+.work-text .facts{display:grid;gap:10px;margin:20px 0 6px;font-size:17px;line-height:1.6}.work-text .facts div{display:grid;grid-template-columns:8.2em minmax(0,1fr);gap:0 16px}.work-text .facts dt{font-weight:800}
+@media (max-width:600px){.work-text .facts{gap:14px}.work-text .facts div{grid-template-columns:1fr}}
