@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#cfe6df">
+<title>프로 사이다 도치씨, 정선영 그림책</title><meta name="description" content="거절이 어려운 당신에게. 정선영이 쓰고 그린 그림책을 한 장씩 넘겨 봅니다.">
+<meta property="og:title" content="프로 사이다 도치씨, 정선영 그림책"><meta property="og:description" content="거절이 어려운 당신에게. 한 장씩 넘겨 보는 3D 그림책"><meta property="og:image" content="https://jeong-seonyeong.github.io/portfolio/dochi-book/assets/share.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:url" content="https://jeong-seonyeong.github.io/portfolio/dochi-book/"><meta property="og:type" content="website"><meta name="robots" content="noindex">
+<link rel="icon" href="assets/icon.png"><link rel="stylesheet" href="assets/fonts/fonts.css"><link rel="stylesheet" href="assets/site.css?v=1"></head>
+<body>
+<main>
+<section class="stage" aria-label="3D 그림책 넘겨 보기">
+ <div class="desk"><canvas id="book" tabindex="0" aria-label="프로 사이다 도치씨 3D 그림책. 왼쪽과 오른쪽 화살표 키로 넘깁니다"></canvas></div>
+ <div class="rail">
+  <div class="name"><h1>프로 사이다 도치씨</h1><p>글 그림 정선영</p></div>
+  <div class="flip"><button type="button" id="prev" aria-label="이전 장"><svg viewBox="0 0 40 40" aria-hidden="true"><path d="M25.500 7C20.500 12 16 16 11.500 20.200c5 4 9.500 8.300 13.800 12.800"/></svg></button><button type="button" id="openit">책 펼치기</button><button type="button" id="next" aria-label="다음 장"><svg viewBox="0 0 40 40" aria-hidden="true"><path d="M14.500 7C19.500 12 24 16 28.500 20.200c-5 4-9.500 8.300-13.800 12.800"/></svg></button></div>
+  <div class="side"><p id="now" aria-live="polite"></p><button type="button" id="turn">앞표지 보기</button></div>
+ </div>
+</section>
+
+<section class="why" aria-labelledby="why-t">
+ <div class="why-in">
+  <div><h2 id="why-t">제작의도</h2><p class="lead">거절 한마디로 지킨 한조각 평화</p></div>
+  <div class="words">
+   <p>도치씨는 싫다는 말을 하지 못합니다. 친구들이 맡긴 과제를 떠안고 쳇바퀴를 돌면서도, 착한 동물이 아니면 안 될 것 같아 끝내 거절하지 못합니다. 아무와도 다투지 않으니 겉으로는 평화로워 보입니다. 하지만 도치씨는 속마음을 가시 속에 감춘 채 혼자 웅크리고 있습니다.</p>
+   <p>착한아이증후군처럼 거절당할까 두려워 자기를 희생하는 사람들이 있습니다. 그런 사람에게 자기를 위해 선의로 거절할 용기를 주고 싶어 이 이야기를 쓰고 그렸습니다.</p>
+   <p>공모 주제 ‘한조각 평화’를 만나 이 책을 다시 펼쳤습니다. 제가 그린 한조각 평화는 남에게 모두 내어 주기 전에 나를 위해 남겨 두는 작은 몫입니다. 도치씨에게 그것은 “미안해, 못할 것 같아”라는 한마디와 차 한 잔을 마실 여유입니다. 그 한 조각을 지키자 몸을 숨기던 가시에서 꽃이 피고, 도치씨만의 향기가 납니다.</p>
+   <p>거절을 배운 도치씨는 혼자가 되지 않습니다. 도울 수 있는 만큼 친구를 돕고, 마지막 장에서는 무섭기만 하던 여우와도 나란히 섭니다. 내 마음을 먼저 돌본 사람이 곁에 있는 이에게도 평화를 한 조각 나눌 수 있다는 마음을 이 장면에 담았습니다.</p>
+  </div>
+ </div>
+ <ul class="change" aria-label="도치씨가 달라지는 세 장면">
+  <li><button type="button" data-see="2"><img src="assets/art/s2.webp" width="1000" height="707" alt="여우 앞에서 몸을 둥글게 만 도치씨" style="object-position:86% 100%"><span>가시 속에 마음을 감추고</span></button></li>
+  <li><button type="button" data-see="9"><img src="assets/art/s9.webp" width="1000" height="707" alt="차를 마시며 부탁을 거절하는 도치씨" style="object-position:22% 0"><span>차 한 잔의 여유를 지키고</span></button></li>
+  <li><button type="button" data-see="12"><img src="assets/art/s12.webp" width="1000" height="707" alt="가시 자리에 꽃이 핀 도치씨" style="object-position:50% 100%"><span>가시에서 꽃을 피웁니다</span></button></li>
+ </ul>
+</section>
+
+<section class="all" aria-labelledby="all-t"><h2 id="all-t">그림 열네 장</h2><ol id="list"></ol></section>
+
+<section class="about" aria-labelledby="about-t">
+ <h2 id="about-t">작품 정보</h2>
+ <dl>
+  <div><dt>작품</dt><dd>프로 사이다 도치씨</dd></div>
+  <div><dt>글과 그림</dt><dd>정선영</dd></div>
+  <div><dt>그린 해</dt><dd>2019년</dd></div>
+  <div><dt>구성</dt><dd>그림 14장, 가로 297mm 세로 210mm</dd></div>
+  <div class="wide"><dt>생성형 AI 사용 범위</dt><dd>이야기와 그림 14장, 표지 그림은 모두 정선영이 직접 쓰고 그렸으며 생성형 AI를 쓰지 않았습니다. 이 웹사이트의 3D 책 화면 코드와 제목 글꼴을 만들고, 제작의도 글을 다듬는 데에는 생성형 AI의 도움을 받았습니다.</dd></div>
+ </dl>
+</section>
+</main>
+
+<dialog id="view" aria-labelledby="vt">
+ <div id="room"><img id="big" alt=""></div>
+ <div id="say"><div class="top"><p id="vn"></p><button type="button" id="vc" aria-label="닫기"><svg viewBox="0 0 40 40" aria-hidden="true"><path d="M9 9.500 31 31M31 9 9.500 31"/></svg></button></div><h3 id="vt"></h3><p id="vb"></p>
+  <div class="acts"><button type="button" id="zoom" aria-pressed="false">더 크게 보기</button><div class="flip two"><button type="button" id="vp" aria-label="이전 그림"><svg viewBox="0 0 40 40" aria-hidden="true"><path d="M25.500 7C20.500 12 16 16 11.500 20.200c5 4 9.500 8.300 13.800 12.800"/></svg></button><button type="button" id="vx" aria-label="다음 그림"><svg viewBox="0 0 40 40" aria-hidden="true"><path d="M14.500 7C19.500 12 24 16 28.500 20.200c-5 4-9.500 8.300-13.800 12.800"/></svg></button></div></div></div>
+</dialog>
+<script src="assets/book3d.js?v=1"></script><script src="assets/site.js?v=1"></script>
+</body></html>
